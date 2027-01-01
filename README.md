@@ -1,5 +1,9 @@
 # msgsrvd
 
+> **Experimental.** This project is an experiment. Do not rely on it in
+> production or for any other work that matters: it may have serious bugs
+> and can change in incompatible ways at any time.
+
 Near real-time messaging server with strong durability guarantees, for
 bare-metal clusters.
 
